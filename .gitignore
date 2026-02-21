@@ -1,0 +1,7 @@
+# Machine-local files (never committed)
+.secrets.zsh
+.zshrc.local
+
+# OS junk
+.DS_Store
+Thumbs.db

@@ -1,0 +1,14 @@
+[user]
+	name = Andrey Zubkov
+	email = oxxxymoron@gmail.com
+
+[credential "https://github.com"]
+	helper =
+	helper = !/usr/bin/env gh auth git-credential
+
+[credential "https://gist.github.com"]
+	helper =
+	helper = !/usr/bin/env gh auth git-credential
+
+[includeIf "gitdir:~/work/"]
+	path = ~/.config/git/config-work
